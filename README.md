@@ -1,34 +1,42 @@
-# Olá, eu sou a Gi! 👋
-### Estudante de Economia na UFABC | Apaixonada por Analtics & Data Storytelling
+<div align="center">
 
-Possuo um background único: misturo a visão analítica da **Economia** e o design da **Comunicação Visual**.
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Oi%2C+eu+sou+a+Gi+%F0%9F%92%9C)
 
-Meu objetivo é transformar dados complexos em histórias claras que geram valor para o negócio. Atualmente, estou focada em **Pricing Strategy**, **Marketplace Dynamics** e **People Analytics**.
+</div>
 
----
+<br>
 
-## 🛠️ Tech Stack
+### 🔮 sobre mim
 
-### Análise & Modelagem
-![Excel](https://img.shields.io/badge/Excel-Advanced-success?style=for-the-badge&logo=microsoft-excel)
-![SQL](https://img.shields.io/badge/SQL-Intermediate-blue?style=for-the-badge&logo=postgresql)
-![Python](https://img.shields.io/badge/Python-Data_Analysis-yellow?style=for-the-badge&logo=python)
+estudante de economia na **UFABC** e estagiária de **Reporting & Analytics** ✨
 
-### Visualização & Storytelling
-![Power Bi](https://img.shields.io/badge/Power_BI-DAX_&_ETL-orange?style=for-the-badge&logo=powerbi)
-![Figma](https://img.shields.io/badge/Figma-Prototyping-pink?style=for-the-badge&logo=figma)
+<br>
 
-### Soft Skills (O meu diferencial)
-* **Economic Thinking:** Pricing, Macroeconomia, Microeconomia, KPIs, Forecasting.
-* **Communication:** Inglês Avançado (C1)
+### 🛠️ tech stack
 
----
+<div align="center">
 
-## 📫 Vamos conversar?
+![SQL](https://img.shields.io/badge/_-7C3AED?style=for-the-badge&logo=mysql&logoColor=white)
+![BigQuery](https://img.shields.io/badge/_-7C3AED?style=for-the-badge&logo=googlebigquery&logoColor=white)
+![Power BI](https://img.shields.io/badge/_-7C3AED?style=for-the-badge&logo=powerbi&logoColor=white)
+![Looker Studio](https://img.shields.io/badge/_-7C3AED?style=for-the-badge&logo=looker&logoColor=white)
+![Python](https://img.shields.io/badge/_-7C3AED?style=for-the-badge&logo=python&logoColor=white)
+![Excel](https://img.shields.io/badge/_-7C3AED?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Adobe](https://img.shields.io/badge/_-7C3AED?style=for-the-badge&logo=adobe&logoColor=white)
+![HTML](https://img.shields.io/badge/_-7C3AED?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/_-7C3AED?style=for-the-badge&logo=css3&logoColor=white)
+![Linux Mint](https://img.shields.io/badge/_-7C3AED?style=for-the-badge&logo=linuxmint&logoColor=white)
 
-Estou sempre aberta a trocas sobre Economia, Dados e como o Design impacta a análise de dados.
+</div>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Giovanna_Francisco-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/giovanna-cristina-francisco/)
-[![Gmail](https://img.shields.io/badge/Gmail-Entre_em_Contato-red?style=for-the-badge&logo=gmail)](mailto:giovanna.cristinafr@gmail.com)
+<br>
 
----
+### 🌙 projetos
+
+<div align="center">
+
+[![repo1](https://github-readme-stats.vercel.app/api/pin/?username=SEU_USER&repo=repo1&title_color=A78BFA&icon_color=C4B5FD&text_color=DDD6FE&bg_color=1E1033&border_color=4C1D95)](https://github.com/SEU_USER/repo1)
+[![repo2](https://github-readme-stats.vercel.app/api/pin/?username=SEU_USER&repo=repo2&title_color=A78BFA&icon_color=C4B5FD&text_color=DDD6FE&bg_color=1E1033&border_color=4C1D95)](https://github.com/SEU_USER/repo2)
+[![repo3](https://github-readme-stats.vercel.app/api/pin/?username=SEU_USER&repo=repo3&title_color=A78BFA&icon_color=C4B5FD&text_color=DDD6FE&bg_color=1E1033&border_color=4C1D95)](https://github.com/SEU_USER/repo3)
+
+</div>
