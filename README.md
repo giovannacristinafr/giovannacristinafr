@@ -1,42 +1,41 @@
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Oi%2C+eu+sou+a+Gi+%F0%9F%92%9C)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&duration=3000&pause=1000&color=9CA3AF&center=true&vCenter=true&width=500&lines=Oi%2C+eu+sou+a+Gi)
 
 </div>
 
 <br>
 
-### 🔮 sobre mim
+### sobre mim
 
 estudante de economia na **UFABC** e estagiária de **Reporting & Analytics** ✨
 
 <br>
 
-### 🛠️ tech stack
+### tech stack
 
 <div align="center">
 
-![SQL](https://img.shields.io/badge/_-7C3AED?style=for-the-badge&logo=mysql&logoColor=white)
-![BigQuery](https://img.shields.io/badge/_-7C3AED?style=for-the-badge&logo=googlebigquery&logoColor=white)
-![Power BI](https://img.shields.io/badge/_-7C3AED?style=for-the-badge&logo=powerbi&logoColor=white)
-![Looker Studio](https://img.shields.io/badge/_-7C3AED?style=for-the-badge&logo=looker&logoColor=white)
-![Python](https://img.shields.io/badge/_-7C3AED?style=for-the-badge&logo=python&logoColor=white)
-![Excel](https://img.shields.io/badge/_-7C3AED?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Adobe](https://img.shields.io/badge/_-7C3AED?style=for-the-badge&logo=adobe&logoColor=white)
-![HTML](https://img.shields.io/badge/_-7C3AED?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/_-7C3AED?style=for-the-badge&logo=css3&logoColor=white)
-![Linux Mint](https://img.shields.io/badge/_-7C3AED?style=for-the-badge&logo=linuxmint&logoColor=white)
+<img src="https://cdn.simpleicons.org/mysql" width="40" height="40" alt="SQL" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/googlebigquery" width="40" height="40" alt="BigQuery" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/powerbi" width="40" height="40" alt="Power BI" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/looker" width="40" height="40" alt="Data Studio" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/python" width="40" height="40" alt="Python" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/adobe" width="40" height="40" alt="Adobe" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/html5" width="40" height="40" alt="HTML" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/css3" width="40" height="40" alt="CSS" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/linuxmint" width="40" height="40" alt="Linux Mint" />
 
 </div>
 
 <br>
 
-### 🌙 projetos
+### projetos
 
 <div align="center">
 
-[![repo1](https://github-readme-stats.vercel.app/api/pin/?username=SEU_USER&repo=repo1&title_color=A78BFA&icon_color=C4B5FD&text_color=DDD6FE&bg_color=1E1033&border_color=4C1D95)](https://github.com/SEU_USER/repo1)
-[![repo2](https://github-readme-stats.vercel.app/api/pin/?username=SEU_USER&repo=repo2&title_color=A78BFA&icon_color=C4B5FD&text_color=DDD6FE&bg_color=1E1033&border_color=4C1D95)](https://github.com/SEU_USER/repo2)
-[![repo3](https://github-readme-stats.vercel.app/api/pin/?username=SEU_USER&repo=repo3&title_color=A78BFA&icon_color=C4B5FD&text_color=DDD6FE&bg_color=1E1033&border_color=4C1D95)](https://github.com/SEU_USER/repo3)
+[![repo1](https://github-readme-stats.vercel.app/api/pin/?username=SEU_USER&repo=repo1&theme=tokyonight&hide_border=true)](https://github.com/SEU_USER/repo1)
+[![repo2](https://github-readme-stats.vercel.app/api/pin/?username=SEU_USER&repo=repo2&theme=tokyonight&hide_border=true)](https://github.com/SEU_USER/repo2)
+[![repo3](https://github-readme-stats.vercel.app/api/pin/?username=SEU_USER&repo=repo3&theme=tokyonight&hide_border=true)](https://github.com/SEU_USER/repo3)
 
 </div>
