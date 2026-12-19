@@ -1,41 +1,53 @@
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&duration=3000&pause=1000&color=9CA3AF&center=true&vCenter=true&width=500&lines=Oi%2C+eu+sou+a+Gi)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&duration=3000&pause=1000&color=9CA3AF&center=true&vCenter=true&width=500&lines=Oi%2C+eu+sou+a+Gi+!)
 
 </div>
 
 <br>
 
-### sobre mim
+### > sobre mim
 
 estudante de economia na **UFABC** e estagiária de **Reporting & Analytics** ✨
 
 <br>
 
-### tech stack
+### > tech stack
 
 <div align="center">
 
-<img src="https://cdn.simpleicons.org/mysql" width="40" height="40" alt="SQL" />&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/googlebigquery" width="40" height="40" alt="BigQuery" />&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/powerbi" width="40" height="40" alt="Power BI" />&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/looker" width="40" height="40" alt="Data Studio" />&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/python" width="40" height="40" alt="Python" />&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/adobe" width="40" height="40" alt="Adobe" />&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/html5" width="40" height="40" alt="HTML" />&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/css3" width="40" height="40" alt="CSS" />&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/linuxmint" width="40" height="40" alt="Linux Mint" />
+<img src="./assets/sql.svg" width="52" alt="SQL" />&nbsp;
+<img src="./assets/bigquery.svg" width="52" alt="BigQuery" />&nbsp;
+<img src="./assets/powerbi.svg" width="52" alt="Power BI" />&nbsp;
+<img src="./assets/datastudio.svg" width="52" alt="Data Studio" />&nbsp;
+<img src="./assets/excel.svg" width="52" alt="Excel" />&nbsp;
+<img src="./assets/python.svg" width="52" alt="Python" />&nbsp;
+<img src="./assets/html.svg" width="52" alt="HTML" />&nbsp;
+<img src="./assets/css.svg" width="52" alt="CSS" />
 
 </div>
 
 <br>
 
-### projetos
+### > tools
 
 <div align="center">
 
-[![repo1](https://github-readme-stats.vercel.app/api/pin/?username=giovannacristinafr&repo=analise-divida-internacional&theme=tokyonight&hide_border=true)](https://github.com/giovannacristinafr/analise-divida-internacional)
-[![repo2](https://github-readme-stats.vercel.app/api/pin/?username=SEU_USER&repo=repo2&theme=tokyonight&hide_border=true)](https://github.com/SEU_USER/repo2)
-[![repo3](https://github-readme-stats.vercel.app/api/pin/?username=SEU_USER&repo=repo3&theme=tokyonight&hide_border=true)](https://github.com/SEU_USER/repo3)
+<img src="./assets/photoshop.svg" width="52" alt="Photoshop" />&nbsp;
+<img src="./assets/illustrator.svg" width="52" alt="Illustrator" />&nbsp;
+<img src="./assets/premiere.svg" width="52" alt="Premiere" />&nbsp;
+<img src="./assets/xd.svg" width="52" alt="XD" />&nbsp;
+<img src="./assets/figma.svg" width="52" alt="Figma" />&nbsp;
+<img src="./assets/linuxmint.svg" width="52" alt="Linux Mint" />
+
+</div>
+
+<br>
+
+### > projetos
+
+<div align="center">
+
+[![analise-divida-internacional](https://github-readme-stats.vercel.app/api/pin/?username=giovannacristinafr&repo=analise-divida-internacional&theme=tokyonight&hide_border=true)](https://github.com/giovannacristinafr/analise-divida-internacional)
 
 </div>
