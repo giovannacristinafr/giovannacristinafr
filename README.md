@@ -34,7 +34,7 @@ estudante de economia na **UFABC** e estagi√°ria de **Reporting & Analytics** ‚ú
 
 <div align="center">
 
-[![repo1](https://github-readme-stats.vercel.app/api/pin/?username=SEU_USER&repo=repo1&theme=tokyonight&hide_border=true)](https://github.com/SEU_USER/repo1)
+[![repo1](https://github-readme-stats.vercel.app/api/pin/?username=giovannacristinafr&repo=repo1&theme=tokyonight&hide_border=true)](https://github.com/giovannacristinafr/analise-divida-internacional)
 [![repo2](https://github-readme-stats.vercel.app/api/pin/?username=SEU_USER&repo=repo2&theme=tokyonight&hide_border=true)](https://github.com/SEU_USER/repo2)
 [![repo3](https://github-readme-stats.vercel.app/api/pin/?username=SEU_USER&repo=repo3&theme=tokyonight&hide_border=true)](https://github.com/SEU_USER/repo3)
 
